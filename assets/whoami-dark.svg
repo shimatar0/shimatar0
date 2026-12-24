@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="96" viewBox="0 0 350 96">
+  <title>$ whoami — shimatar0</title>
+  <rect width="350" height="96" rx="5" fill="#1a1b27"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <text x="25" y="35" font-size="16" fill="#a9b1d6"><tspan fill="#73daca" font-weight="bold">$</tspan> whoami</text>
+    <text x="25" y="72" font-size="26" font-weight="bold" fill="#c0caf5">shimatar0</text>
+  </g>
+  <circle cx="297" cy="29" r="4" fill="#f7768e"/>
+  <circle cx="311" cy="29" r="4" fill="#e0af68"/>
+  <circle cx="325" cy="29" r="4" fill="#9ece6a"/>
+</svg>
